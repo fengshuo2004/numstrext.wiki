@@ -70,10 +70,8 @@ Version | Updates/Changes
 
 &emsp;finds the index (position) of the `num`th time `sbustr` occured in `str`
 > This block uses Scratch-style indexing (i.e. counts from 1)
-
-if `substr` is not found in `str`, returns `0`;
-
-if parameter `num` is more than the number of times `substr` occured (over-indexing), `-1` is returned
+<br/> if `substr` is not found in `str`, returns `0`;
+<br/> if parameter `num` is more than the number of times `substr` occured (over-indexing), `-1` is returned
 
 *string* (letter (**startIndex**) to (**stopIndex**) of [**str**])
 
