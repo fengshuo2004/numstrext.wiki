@@ -1,5 +1,5 @@
 # Scratch Number String Extension Documentation
-This Doc is still updating and have missing parts
+> Please note: This Doc is still updating and have missing parts
 ## Content
 * About
     * Introduction
@@ -27,13 +27,18 @@ Version | Updates/Changes
 0.1 | The first build, string and arithmetic operations added
 0.2 | Fixed the JS style (starting from 0) index, now it starts at 1 which is what the rest of scratch do <br/> JS popup functions added
 0.3 | Clipboard copying function added <br/> Arithmetic functions added
-0.4 | Cookie functions added <br/> Fixed invalid input, now return things on error
+1.0 | Cookie functions added <br/> Fixed invalid input, now return things on error
+1.1 | Fix bugs caused by RegExp special character <br/> Chinese translated version added
+1.2 | File I/O (text file upload and download) features added
+**2.0** | **Control keys detection features added**
+2.1α | Play audio from extenal site
+The current version pushed on this repository is version 2.0
 #### Parallel Versions
 *code.js* - 🇬🇧Default version in English, always the first one to update [🚀Launch](http://scratchx.org/?url=https://fengshuo2004.github.io/NumStr-Ext/code.js)
 
 *code_ZH.js* - 🇨🇳Chinese translation [🚀Launch](http://scratchx.org/?url=https://fengshuo2004.github.io/NumStr-Ext/code_ZH.js)
 
-*code_CC.js* - 📎ClipCC Compatible version (exported file can be imported into ClipCC) **Depreciated** stopped updating since v0.5 [🚀Launch](http://scratchx.org/?url=https://fengshuo2004.github.io/NumStr-Ext/code_CC.js)
+*code_CC.js* - 📎ClipCC Compatible version (exported file can be imported into ClipCC) **Depreciated**, stopped updating since v1.0 [🚀Launch](http://scratchx.org/?url=https://fengshuo2004.github.io/NumStr-Ext/code_CC.js)
 ## Blocks
 ### String Extensions
 *string* (lower case of [**str**])
