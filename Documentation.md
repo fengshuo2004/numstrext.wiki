@@ -32,6 +32,7 @@ Version | Updates/Changes
 1.2 | File I/O (text file upload and download) features added
 **2.0** | **Control keys detection features added**
 2.1α | Play audio from extenal site
+
 The current version pushed on this repository is version 2.0
 #### Parallel Versions
 *code.js* - 🇬🇧Default version in English, always the first one to update [🚀Launch](http://scratchx.org/?url=https://fengshuo2004.github.io/NumStr-Ext/code.js)
