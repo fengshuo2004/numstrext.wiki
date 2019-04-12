@@ -1,0 +1,1 @@
+Software Copyright © 2019 David Feng under the license of [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/)
